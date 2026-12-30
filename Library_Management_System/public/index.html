@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 My Library</h1>
+        <p>Manage your books in one place</p>
+    </header>
+
+    <main>
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="totalBooks">0</h2>
+                <p>Total Books</p>
+            </div>
+            <div class="stat-card">
+                <h2>📖</h2>
+                <p>Library Collection</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2 id="formTitle">Add New Book</h2>
+
+            <form id="bookForm">
+                <input type="text" id="title"
+                    placeholder="Enter book title" required>
+
+                <input type="text" id="author"
+                    placeholder="Enter author name" required>
+
+                <input type="text" id="category"
+                    placeholder="Enter category" required>
+
+                <button type="submit" id="submitBtn">
+                    Add Book
+                </button>
+
+                <button type="button" id="cancelBtn" hidden>
+                    Cancel Edit
+                </button>
+            </form>
+        </section>
+
+        <section class="books-section">
+            <h2>Available Books</h2>
+
+            <div id="bookList" class="book-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Library Management System | Created by Himpari Agarwal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
